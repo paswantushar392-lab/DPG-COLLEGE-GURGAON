@@ -1,0 +1,1 @@
+new Typed('#typing',{strings:['B.Tech Student','Web Developer','Programmer'],typeSpeed:60,backSpeed:40,loop:true});tsParticles.load('particles',{particles:{number:{value:60},move:{enable:true},links:{enable:true},color:{value:'#00d4ff'}}});
